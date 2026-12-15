@@ -27,7 +27,7 @@
 
 <h1>Política de privacidad de Cuentas Claras</h1>
 <p class="fecha">Vigente desde el 5 de diciembre de 2026</p>
-<p class="fecha">Última actualización: 9 de diciembre de 2026</p>
+<p class="fecha">Última actualización: 14 de diciembre de 2026</p>
 
 <p>Esta política explica cómo la aplicación <strong>Cuentas Claras</strong> para Android
 (<code>com.jfortizu.cuentasclaras</code>), publicada por <strong>JFOrtiz Apps</strong>, trata tu información.</p>
@@ -35,15 +35,33 @@
 <h2>En resumen</h2>
 <ul>
   <li>Tus datos se guardan solo en tu teléfono.</li>
-  <li>La app no usa Internet: no pide ese permiso ni ningún otro.</li>
+  <li>La app no usa Internet: no pide ese permiso.</li>
+  <li>Solo usa dos permisos, para el recordatorio diario opcional (ver «Permisos»).</li>
   <li>No hay cuentas de usuario, anuncios, analítica ni reportes de fallos.</li>
-  <li>JFOrtiz Apps no recibe ni puede ver tus datos.</li>
+  <li>JFOrtiz Apps no recibe ni puede ver tus datos (salvo lo que tú decidas enviar por correo).</li>
 </ul>
 
 <h3>Qué datos guarda la app</h3>
-<p>Solo lo que tú escribes en ella: ingresos, gastos, categorías, meses y sus porcentajes.
-También guarda la fecha de tu último respaldo para recordarte cuándo hacer otro.
-La app no pide tu nombre, correo, ubicación, contactos ni datos bancarios.</p>
+<p>Lo que tú escribes o eliges en ella: ingresos, gastos, categorías y sus iconos, meses y sus porcentajes,
+ahorro (decisiones, retiros y ahorro inicial) y tus ajustes, como el saldo entre meses.</p>
+<p>Además, para funcionar, guarda en el teléfono:</p>
+<ul>
+  <li>La fecha de tu último respaldo y hasta cuándo pospusiste el aviso de hacer otro.</li>
+  <li>Del recordatorio: si está encendido, la hora elegida, cuándo toca el próximo aviso y la fecha y hora en que
+      creaste el último movimiento (para no avisarte si ya anotaste algo ese día).</li>
+  <li>Una copia de tus datos antes de restaurar un respaldo o de importar un Excel.</li>
+</ul>
+<p>La app no pide tu nombre, correo, ubicación, contactos ni datos bancarios.</p>
+
+<h3>Permisos</h3>
+<p>El recordatorio diario está apagado hasta que tú lo enciendas. Usa:</p>
+<ul>
+  <li><strong>Notificaciones</strong> (<code>POST_NOTIFICATIONS</code>): para mostrar el aviso. Se pide solo al
+      encender el recordatorio y puedes quitarlo en los ajustes del teléfono. El aviso no muestra montos ni datos.</li>
+  <li><strong>Ejecutarse al iniciar el teléfono</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): para volver a
+      programar el aviso después de reiniciar.</li>
+</ul>
+<p>El aviso lo programa y lo muestra tu propio teléfono; no pasa por ningún servidor.</p>
 
 <h3>Dónde se guardan</h3>
 <p>En el almacenamiento privado de la app en tu dispositivo. Otras apps no pueden leerlo.</p>
@@ -59,6 +77,10 @@ desactivarla en los ajustes de copia de seguridad de tu teléfono.</p>
 compartir de Android para que decidas dónde guardarlo o a quién enviarlo. Desde ese momento, ese
 archivo queda bajo el control del destino que elegiste (por ejemplo, tu almacenamiento en la nube o
 una app de mensajería).</p>
+
+<h3>Comentarios por correo</h3>
+<p>Si eliges «Enviar comentarios», se abre tu app de correo con un mensaje que incluye la versión de la app, el modelo
+del teléfono y la versión de Android. Tú decides si lo envías y puedes borrar esos datos antes.</p>
 
 <h3>Importar un Excel o restaurar un respaldo</h3>
 <p>Los archivos que eliges para importar o restaurar se leen dentro de tu teléfono. No se envían a
@@ -83,14 +105,23 @@ seguridad de tu cuenta de Google; esos se borran desde donde los guardaste.</p>
 <section lang="en">
 <h1>Cuentas Claras – Privacy Policy</h1>
 <p class="fecha">Effective December 5, 2026</p>
-<p class="fecha">Last updated: December 9, 2026</p>
+<p class="fecha">Last updated: December 14, 2026</p>
 <p><strong>Cuentas Claras</strong> (<code>com.jfortizu.cuentasclaras</code>), published by
 <strong>JFOrtiz Apps</strong>:</p>
 <ul>
-  <li>Stores only the data you enter (income, expenses, categories, months and percentages) and the
-      date of your last backup. It stores them in the app's private storage on your device.</li>
-  <li>Does not use the Internet and requests no permissions. It has no accounts, ads, analytics or
-      crash reporting. JFOrtiz Apps never receives your data.</li>
+  <li>Stores what you enter or choose (income, expenses, categories and their icons, months and percentages,
+      savings and settings) in the app's private storage on your device.</li>
+  <li>It also stores on your device: the date of your last backup and until when you postponed the backup notice;
+      for the daily reminder, whether it is on, the chosen time, when the next notice is due and when you last
+      created an entry; and a copy of your data before restoring a backup or importing an Excel file.</li>
+  <li>Does not use the Internet. It has no accounts, ads, analytics or crash reporting. JFOrtiz Apps does not
+      receive your data.</li>
+  <li>Uses two permissions, only for the optional daily reminder (off by default):
+      <code>POST_NOTIFICATIONS</code>, to show the notice (asked only when you turn the reminder on; the notice shows
+      no amounts or data), and <code>RECEIVE_BOOT_COMPLETED</code>, to schedule it again after the phone restarts.
+      The notice is scheduled and shown by your own phone; no server is involved.</li>
+  <li>If you choose to send feedback, your email app opens with a message that includes the app version, phone model
+      and Android version. You decide whether to send it.</li>
   <li>Allows Android's automatic backup. If you have it turned on, Android may include the app's data
       in your Google account backup under Google's terms.</li>
   <li>Exports a backup file only when you ask. You choose where it goes through Android's share menu.
